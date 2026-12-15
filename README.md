@@ -33,7 +33,7 @@ Then open `http://localhost:8000` (or `:3000` for `serve`) and click to play.
 ## Roadmap
 
 - [x] **Phase 1 — Core loop:** first-person movement, raycast shooting, chasing bots, waves, HUD
-- [ ] **Phase 2 — Weapons:** multiple guns (SMG, shotgun, sniper), weapon switching, spread/recoil
+- [x] **Phase 2 — Weapons:** SMG, shotgun, sniper with viewmodels, ADS + sniper scope, recoil, procedural sound; bots shoot back with tracers and line-of-sight; shadows, textures, bigger map
 - [ ] **Phase 3 — Map & loot:** bigger map, loot crates, health packs, armor
 - [ ] **Phase 4 — Battle royale:** shrinking safe zone, bot-vs-bot fights, placement/rank
 - [ ] **Phase 5 — Polish:** character models, animations, sound, minimap, mobile controls
